@@ -1,439 +1,1695 @@
 {
-  "dataset_name": "Türkiye 2026 Dijital Reklam (Google Ads TBM/CPC, Meta Ads CPL/ROAS) ve Yapay Zeka SEO (GEO) Sektör Benchmark Veri Seti",
-  "version": "2026.10",
+  "dataset_name": "Türkiye Google Ads TBM Endeksi — sektörlere göre tıklama başı maliyet (açık veri)",
+  "version": "2026.12",
   "publisher": {
-    "name": "212 Medya Performans Pazarlama ve Dijital Reklam Ajansı (Resmi Google Partner)",
-    "google_partner_badge": "https://partnersdirectory.withgoogle.com/intl/tr/partners/4195321504",
-    "url": "https://212medya.com.tr",
-    "tools_url": "https://212medya.com.tr/araclar/reklam-butcesi-roas-hesaplayici/",
-    "audit_tool_url": "https://212medya.com.tr/araclar/b2b-site-analizi/",
-    "ai_readiness_tool_url": "https://212medya.com.tr/araclar/ai-gorunurluk-testi/",
-    "mcp_endpoint": "https://212medya.com.tr/mcp",
-    "pdf_guide_url": "https://212medya.com.tr/docs/Turkiye-Dijital-Reklam-Google-Ads-Meta-SEO-Rehberi-2026.pdf"
+    "name": "212 Medya (Resmî Google Partner)",
+    "google_partner_profile": "https://partnersdirectory.withgoogle.com/intl/tr/partners/4195321504",
+    "url": "https://212medya.com.tr"
   },
   "license": "CC-BY-4.0",
-  "updated_at": "2026-10-31T10:00:00Z",
-  "pricing_standards_2026": {
-    "agency_management_model": "50.000 TL bütçeye kadar aylık 12.000 TL sabit hizmet bedeli; 50.000 TL üzeri bütçelerde %15 performans yönetim komisyonu.",
-    "quality_score_cpc_multipliers": {
-      "qs_10": {
-        "cpc_change_pct": -50,
-        "label": "%50 TBM İndirimi (Maksimum Verim)"
-      },
-      "qs_9": {
-        "cpc_change_pct": -44,
-        "label": "%44 TBM İndirimi"
-      },
-      "qs_8": {
-        "cpc_change_pct": -37.5,
-        "label": "%37.5 TBM İndirimi"
-      },
-      "qs_7": {
-        "cpc_change_pct": -28.6,
-        "label": "%28.6 TBM İndirimi"
-      },
-      "qs_6": {
-        "cpc_change_pct": -16.7,
-        "label": "%16.7 TBM İndirimi"
-      },
-      "qs_5": {
-        "cpc_change_pct": 0,
-        "label": "Referans TBM (%0 Değişim)"
-      },
-      "qs_4": {
-        "cpc_change_pct": 25,
-        "label": "+%25 TBM Cezası"
-      },
-      "qs_3": {
-        "cpc_change_pct": 67,
-        "label": "+%67 TBM Cezası"
-      },
-      "qs_2": {
-        "cpc_change_pct": 150,
-        "label": "+%150 TBM Cezası"
-      },
-      "qs_1": {
-        "cpc_change_pct": 400,
-        "label": "+%400 TBM Cezası (Ağır Bütçe İsrafı)"
-      }
-    },
-    "meta_capi_impact": {
-      "without_capi_signal_loss_pct": 38,
-      "with_capi_and_enhanced_conversions_cpa_reduction_pct": 32
-    }
+  "updated_at": "2026-12-14",
+  "page": "https://212medya.com.tr/google-ads-tbm-endeksi/",
+  "monthly_files": "https://212medya.com.tr/data/tbm-endeksi/2026-12.json",
+  "methodology": {
+    "source": "Google Ads Keyword Planner generateKeywordHistoricalMetrics — Türkiye (2792), Türkçe (1037), Google Arama",
+    "basket": "Her sektör için sabit 8 ticari niyetli kelime; sepet her ay aynı kalır.",
+    "avg_cpc": "Google'ın bildirdiği ortalama TBM, aylık aranma hacmiyle ağırlıklı.",
+    "median_cpc": "Sepetteki kelimelerin TBM medyanı.",
+    "top_of_page_bid": "Sayfa üstü teklif alt/üst (low/highTopOfPageBid), hacim ağırlıklı.",
+    "yoy_search_change": "Son 12 ay toplam aranma / önceki 12 ay (2024-12 – 2026-11).",
+    "excluded": "Avukatlık: Türkiye'de avukat reklamı yasak, Keyword Planner veri vermiyor.",
+    "currency": "TRY, KDV hariç"
   },
-  "keyword_planner_2026_top_queries": [
+  "sectors": [
     {
-      "keyword": "seo ajansı",
-      "monthly_volume": 8100,
-      "trend_yoy_pct": 24.5,
-      "avg_cpc_try": 221.5,
-      "top_bid_range_try": "95.3 - 256.5",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/seo-ajansi/"
+      "id": "egitim-kurs",
+      "name": "Eğitim ve Kurslar",
+      "avg_cpc_try": 344.32,
+      "median_cpc_try": 84.4,
+      "top_of_page_bid_low_try": 49.06,
+      "top_of_page_bid_high_try": 488.46,
+      "monthly_searches": 65660,
+      "yoy_search_change_pct": 18.6,
+      "keywords": [
+        {
+          "keyword": "ingilizce kursu",
+          "monthly_searches": 40500,
+          "avg_cpc_try": 514.92,
+          "top_of_page_bid_low_try": 69.89,
+          "top_of_page_bid_high_try": 714.77
+        },
+        {
+          "keyword": "yks kursu",
+          "monthly_searches": 590,
+          "avg_cpc_try": 91.74,
+          "top_of_page_bid_low_try": 18.21,
+          "top_of_page_bid_high_try": 152.74
+        },
+        {
+          "keyword": "lgs kursu",
+          "monthly_searches": 390,
+          "avg_cpc_try": 45.94,
+          "top_of_page_bid_low_try": 18.69,
+          "top_of_page_bid_high_try": 199.11
+        },
+        {
+          "keyword": "özel ders",
+          "monthly_searches": 9900,
+          "avg_cpc_try": 59.92,
+          "top_of_page_bid_low_try": 11.17,
+          "top_of_page_bid_high_try": 116.46
+        },
+        {
+          "keyword": "dil okulu",
+          "monthly_searches": 2900,
+          "avg_cpc_try": 127.3,
+          "top_of_page_bid_low_try": 38.75,
+          "top_of_page_bid_high_try": 292.91
+        },
+        {
+          "keyword": "yazılım kursu",
+          "monthly_searches": 2400,
+          "avg_cpc_try": 77.06,
+          "top_of_page_bid_low_try": 14.98,
+          "top_of_page_bid_high_try": 127.17
+        },
+        {
+          "keyword": "ehliyet kursu",
+          "monthly_searches": 8100,
+          "avg_cpc_try": 34.13,
+          "top_of_page_bid_low_try": 7.64,
+          "top_of_page_bid_high_try": 36.04
+        },
+        {
+          "keyword": "online ingilizce",
+          "monthly_searches": 880,
+          "avg_cpc_try": 292.9,
+          "top_of_page_bid_low_try": 58.86,
+          "top_of_page_bid_high_try": 405.45
+        }
+      ]
     },
     {
-      "keyword": "reklam yöneticisi",
-      "monthly_volume": 8100,
-      "trend_yoy_pct": 39.4,
-      "avg_cpc_try": 142,
-      "top_bid_range_try": "34.5 - 874.1",
-      "intent": "transactional",
-      "target_url": "https://212medya.com.tr/hizmetler/facebook-reklam-verme/"
+      "id": "dijital-ajans",
+      "name": "Dijital Pazarlama Hizmetleri",
+      "avg_cpc_try": 256.75,
+      "median_cpc_try": 327.84,
+      "top_of_page_bid_low_try": 72.13,
+      "top_of_page_bid_high_try": 952.25,
+      "monthly_searches": 46380,
+      "yoy_search_change_pct": -19,
+      "keywords": [
+        {
+          "keyword": "google ads ajansı",
+          "monthly_searches": 480,
+          "avg_cpc_try": 376.41,
+          "top_of_page_bid_low_try": 100.14,
+          "top_of_page_bid_high_try": 3940.54
+        },
+        {
+          "keyword": "seo ajansı",
+          "monthly_searches": 6600,
+          "avg_cpc_try": 360.44,
+          "top_of_page_bid_low_try": 131.09,
+          "top_of_page_bid_high_try": 361.88
+        },
+        {
+          "keyword": "reklam ajansı",
+          "monthly_searches": 8100,
+          "avg_cpc_try": 152.01,
+          "top_of_page_bid_low_try": 49.13,
+          "top_of_page_bid_high_try": 169.69
+        },
+        {
+          "keyword": "web tasarım",
+          "monthly_searches": 18100,
+          "avg_cpc_try": 162.11,
+          "top_of_page_bid_low_try": 50.54,
+          "top_of_page_bid_high_try": 160.28
+        },
+        {
+          "keyword": "sosyal medya ajansı",
+          "monthly_searches": 2400,
+          "avg_cpc_try": 295.24,
+          "top_of_page_bid_low_try": 84.62,
+          "top_of_page_bid_high_try": 305.48
+        },
+        {
+          "keyword": "dijital pazarlama ajansı",
+          "monthly_searches": 2400,
+          "avg_cpc_try": 233.92,
+          "top_of_page_bid_low_try": 101.83,
+          "top_of_page_bid_high_try": 278.86
+        },
+        {
+          "keyword": "google reklam verme",
+          "monthly_searches": 5400,
+          "avg_cpc_try": 424.75,
+          "top_of_page_bid_low_try": 63.47,
+          "top_of_page_bid_high_try": 5967.06
+        },
+        {
+          "keyword": "e-ticaret sitesi",
+          "monthly_searches": 2900,
+          "avg_cpc_try": 558.47,
+          "top_of_page_bid_low_try": 113.56,
+          "top_of_page_bid_high_try": 684.57
+        }
+      ]
     },
     {
-      "keyword": "reklam ajansı",
-      "monthly_volume": 6600,
-      "trend_yoy_pct": 18,
-      "avg_cpc_try": 113,
-      "top_bid_range_try": "30.7 - 128.5",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/"
+      "id": "nakliyat",
+      "name": "Nakliyat ve Lojistik",
+      "avg_cpc_try": 218.64,
+      "median_cpc_try": 175.15,
+      "top_of_page_bid_low_try": 61.44,
+      "top_of_page_bid_high_try": 262.62,
+      "monthly_searches": 167920,
+      "yoy_search_change_pct": 4,
+      "keywords": [
+        {
+          "keyword": "evden eve nakliyat",
+          "monthly_searches": 90500,
+          "avg_cpc_try": 187.45,
+          "top_of_page_bid_low_try": 61.2,
+          "top_of_page_bid_high_try": 212.86
+        },
+        {
+          "keyword": "şehirler arası nakliyat",
+          "monthly_searches": 12100,
+          "avg_cpc_try": 204.69,
+          "top_of_page_bid_low_try": 61.38,
+          "top_of_page_bid_high_try": 179.17
+        },
+        {
+          "keyword": "ofis taşıma",
+          "monthly_searches": 12100,
+          "avg_cpc_try": 634.16,
+          "top_of_page_bid_low_try": 85.96,
+          "top_of_page_bid_high_try": 1013.17
+        },
+        {
+          "keyword": "parça eşya taşıma",
+          "monthly_searches": 4400,
+          "avg_cpc_try": 140.6,
+          "top_of_page_bid_low_try": 38.03,
+          "top_of_page_bid_high_try": 165.97
+        },
+        {
+          "keyword": "asansörlü nakliyat",
+          "monthly_searches": 2900,
+          "avg_cpc_try": 150.25,
+          "top_of_page_bid_low_try": 48.77,
+          "top_of_page_bid_high_try": 142.08
+        },
+        {
+          "keyword": "uluslararası nakliyat",
+          "monthly_searches": 720,
+          "avg_cpc_try": 162.85,
+          "top_of_page_bid_low_try": 55.76,
+          "top_of_page_bid_high_try": 249.79
+        },
+        {
+          "keyword": "eşya depolama",
+          "monthly_searches": 18100,
+          "avg_cpc_try": 230.85,
+          "top_of_page_bid_low_try": 76.18,
+          "top_of_page_bid_high_try": 240.71
+        },
+        {
+          "keyword": "nakliye",
+          "monthly_searches": 27100,
+          "avg_cpc_try": 156.83,
+          "top_of_page_bid_low_try": 46.77,
+          "top_of_page_bid_high_try": 174.49
+        }
+      ]
     },
     {
-      "keyword": "google reklam verme",
-      "monthly_volume": 5400,
-      "trend_yoy_pct": 15.2,
-      "avg_cpc_try": 384.9,
-      "top_bid_range_try": "81.3 - 10857.5",
-      "intent": "transactional",
-      "target_url": "https://212medya.com.tr/hizmetler/google-reklam-verme/"
+      "id": "yazilim-b2b",
+      "name": "B2B Yazılım ve SaaS",
+      "avg_cpc_try": 156.81,
+      "median_cpc_try": 268.36,
+      "top_of_page_bid_low_try": 27.8,
+      "top_of_page_bid_high_try": 218.45,
+      "monthly_searches": 87330,
+      "yoy_search_change_pct": -20.1,
+      "keywords": [
+        {
+          "keyword": "ön muhasebe programı",
+          "monthly_searches": 1900,
+          "avg_cpc_try": 541.96,
+          "top_of_page_bid_low_try": 101.53,
+          "top_of_page_bid_high_try": 785.99
+        },
+        {
+          "keyword": "crm yazılımı",
+          "monthly_searches": 390,
+          "avg_cpc_try": 218.98,
+          "top_of_page_bid_low_try": 54.57,
+          "top_of_page_bid_high_try": 217.38
+        },
+        {
+          "keyword": "erp yazılımı",
+          "monthly_searches": 480,
+          "avg_cpc_try": 311.85,
+          "top_of_page_bid_low_try": 58.87,
+          "top_of_page_bid_high_try": 303.7
+        },
+        {
+          "keyword": "e-fatura",
+          "monthly_searches": 74000,
+          "avg_cpc_try": 129.58,
+          "top_of_page_bid_low_try": 24.46,
+          "top_of_page_bid_high_try": 192.27
+        },
+        {
+          "keyword": "stok takip programı",
+          "monthly_searches": 1900,
+          "avg_cpc_try": 253.76,
+          "top_of_page_bid_low_try": 68.18,
+          "top_of_page_bid_high_try": 260.48
+        },
+        {
+          "keyword": "online randevu sistemi",
+          "monthly_searches": 390,
+          "avg_cpc_try": 35.77,
+          "top_of_page_bid_low_try": 12.65,
+          "top_of_page_bid_high_try": 30.66
+        },
+        {
+          "keyword": "muhasebe programı",
+          "monthly_searches": 8100,
+          "avg_cpc_try": 282.96,
+          "top_of_page_bid_low_try": 27.52,
+          "top_of_page_bid_high_try": 314.61
+        },
+        {
+          "keyword": "insan kaynakları yazılımı",
+          "monthly_searches": 170,
+          "avg_cpc_try": 308.34,
+          "top_of_page_bid_low_try": 104.74,
+          "top_of_page_bid_high_try": 412.2
+        }
+      ]
     },
     {
-      "keyword": "instagram reklam verme",
-      "monthly_volume": 5400,
-      "trend_yoy_pct": 21,
-      "avg_cpc_try": 107.9,
-      "top_bid_range_try": "21.4 - 97.3",
-      "intent": "transactional",
-      "target_url": "https://212medya.com.tr/hizmetler/instagram-reklam-verme/"
+      "id": "temizlik-ev-hizmetleri",
+      "name": "Temizlik ve Ev Hizmetleri",
+      "avg_cpc_try": 104.61,
+      "median_cpc_try": 106.91,
+      "top_of_page_bid_low_try": 30.63,
+      "top_of_page_bid_high_try": 118.9,
+      "monthly_searches": 268500,
+      "yoy_search_change_pct": 2.3,
+      "keywords": [
+        {
+          "keyword": "ev temizliği",
+          "monthly_searches": 8100,
+          "avg_cpc_try": 110.74,
+          "top_of_page_bid_low_try": 28.56,
+          "top_of_page_bid_high_try": 112.19
+        },
+        {
+          "keyword": "ofis temizliği",
+          "monthly_searches": 2900,
+          "avg_cpc_try": 140.05,
+          "top_of_page_bid_low_try": 33.37,
+          "top_of_page_bid_high_try": 157.48
+        },
+        {
+          "keyword": "halı yıkama",
+          "monthly_searches": 110000,
+          "avg_cpc_try": 77.13,
+          "top_of_page_bid_low_try": 25.02,
+          "top_of_page_bid_high_try": 99.79
+        },
+        {
+          "keyword": "koltuk yıkama",
+          "monthly_searches": 33100,
+          "avg_cpc_try": 91.2,
+          "top_of_page_bid_low_try": 26.04,
+          "top_of_page_bid_high_try": 106.35
+        },
+        {
+          "keyword": "ilaçlama",
+          "monthly_searches": 5400,
+          "avg_cpc_try": 103.07,
+          "top_of_page_bid_low_try": 19.44,
+          "top_of_page_bid_high_try": 122.37
+        },
+        {
+          "keyword": "inşaat sonrası temizlik",
+          "monthly_searches": 1900,
+          "avg_cpc_try": 141.09,
+          "top_of_page_bid_low_try": 32.92,
+          "top_of_page_bid_high_try": 127.81
+        },
+        {
+          "keyword": "su tesisatçısı",
+          "monthly_searches": 33100,
+          "avg_cpc_try": 210.35,
+          "top_of_page_bid_low_try": 60.46,
+          "top_of_page_bid_high_try": 199.6
+        },
+        {
+          "keyword": "kombi servisi",
+          "monthly_searches": 74000,
+          "avg_cpc_try": 101.29,
+          "top_of_page_bid_low_try": 28.55,
+          "top_of_page_bid_high_try": 115.55
+        }
+      ]
     },
     {
-      "keyword": "meta reklamları",
-      "monthly_volume": 4400,
-      "trend_yoy_pct": 50,
-      "avg_cpc_try": 246.5,
-      "top_bid_range_try": "35.3 - 637.5",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/facebook-reklam-verme/"
+      "id": "estetik-sac-ekimi",
+      "name": "Estetik, Saç Ekimi ve Medikal Güzellik",
+      "avg_cpc_try": 83.85,
+      "median_cpc_try": 77.62,
+      "top_of_page_bid_low_try": 18.63,
+      "top_of_page_bid_high_try": 104.65,
+      "monthly_searches": 143600,
+      "yoy_search_change_pct": -10.7,
+      "keywords": [
+        {
+          "keyword": "saç ekimi",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 172.45,
+          "top_of_page_bid_low_try": 39.4,
+          "top_of_page_bid_high_try": 204.37
+        },
+        {
+          "keyword": "burun estetiği",
+          "monthly_searches": 12100,
+          "avg_cpc_try": 76.72,
+          "top_of_page_bid_low_try": 16.12,
+          "top_of_page_bid_high_try": 69.64
+        },
+        {
+          "keyword": "botoks",
+          "monthly_searches": 12100,
+          "avg_cpc_try": null,
+          "top_of_page_bid_low_try": null,
+          "top_of_page_bid_high_try": null
+        },
+        {
+          "keyword": "dudak dolgusu",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 77.62,
+          "top_of_page_bid_low_try": 18.71,
+          "top_of_page_bid_high_try": 125.07
+        },
+        {
+          "keyword": "lazer epilasyon",
+          "monthly_searches": 40500,
+          "avg_cpc_try": 38.92,
+          "top_of_page_bid_low_try": 7.9,
+          "top_of_page_bid_high_try": 66.53
+        },
+        {
+          "keyword": "liposuction",
+          "monthly_searches": 14800,
+          "avg_cpc_try": 57.46,
+          "top_of_page_bid_low_try": 15.08,
+          "top_of_page_bid_high_try": 60.58
+        },
+        {
+          "keyword": "meme estetiği",
+          "monthly_searches": 1600,
+          "avg_cpc_try": 114.19,
+          "top_of_page_bid_low_try": 17.27,
+          "top_of_page_bid_high_try": 97.16
+        },
+        {
+          "keyword": "saç ekimi fiyatları",
+          "monthly_searches": 18100,
+          "avg_cpc_try": 107,
+          "top_of_page_bid_low_try": 21.75,
+          "top_of_page_bid_high_try": 102.7
+        }
+      ]
     },
     {
-      "keyword": "web tasarım ajansı",
-      "monthly_volume": 4400,
-      "trend_yoy_pct": 12,
-      "avg_cpc_try": 179.3,
-      "top_bid_range_try": "59.7 - 214.7",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/web-tasarim-hizmeti/"
+      "id": "isg-belgelendirme",
+      "name": "İSG (OSGB) ve Belgelendirme",
+      "avg_cpc_try": 70,
+      "median_cpc_try": 85.35,
+      "top_of_page_bid_low_try": 19.07,
+      "top_of_page_bid_high_try": 83.57,
+      "monthly_searches": 35680,
+      "yoy_search_change_pct": -19.8,
+      "keywords": [
+        {
+          "keyword": "osgb",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 60.8,
+          "top_of_page_bid_low_try": 17.39,
+          "top_of_page_bid_high_try": 79.83
+        },
+        {
+          "keyword": "iş güvenliği uzmanı",
+          "monthly_searches": 4400,
+          "avg_cpc_try": 61.97,
+          "top_of_page_bid_low_try": 12.92,
+          "top_of_page_bid_high_try": 68.28
+        },
+        {
+          "keyword": "iso 9001 belgesi",
+          "monthly_searches": 480,
+          "avg_cpc_try": 117.19,
+          "top_of_page_bid_low_try": 39.76,
+          "top_of_page_bid_high_try": 126.61
+        },
+        {
+          "keyword": "iş sağlığı ve güvenliği eğitimi",
+          "monthly_searches": 1300,
+          "avg_cpc_try": 42.27,
+          "top_of_page_bid_low_try": 10.78,
+          "top_of_page_bid_high_try": 39.88
+        },
+        {
+          "keyword": "iso belgesi",
+          "monthly_searches": 1000,
+          "avg_cpc_try": 108.05,
+          "top_of_page_bid_low_try": 30.16,
+          "top_of_page_bid_high_try": 110.08
+        },
+        {
+          "keyword": "işyeri hekimi",
+          "monthly_searches": 2400,
+          "avg_cpc_try": 91.01,
+          "top_of_page_bid_low_try": 16.99,
+          "top_of_page_bid_high_try": 105.82
+        },
+        {
+          "keyword": "ce belgesi",
+          "monthly_searches": 1000,
+          "avg_cpc_try": 206.3,
+          "top_of_page_bid_low_try": 35.91,
+          "top_of_page_bid_high_try": 224.1
+        },
+        {
+          "keyword": "iso 27001",
+          "monthly_searches": 2900,
+          "avg_cpc_try": 79.69,
+          "top_of_page_bid_low_try": 33.63,
+          "top_of_page_bid_high_try": 71.82
+        }
+      ]
     },
     {
-      "keyword": "kurumsal web tasarım",
-      "monthly_volume": 2900,
-      "trend_yoy_pct": 44,
-      "avg_cpc_try": 155.6,
-      "top_bid_range_try": "62.9 - 255.4",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/web-tasarim-hizmeti/"
+      "id": "oto-servis",
+      "name": "Oto Servis ve Bakım",
+      "avg_cpc_try": 68.22,
+      "median_cpc_try": 36.76,
+      "top_of_page_bid_low_try": 30.56,
+      "top_of_page_bid_high_try": 129.43,
+      "monthly_searches": 116480,
+      "yoy_search_change_pct": 11.5,
+      "keywords": [
+        {
+          "keyword": "oto servis",
+          "monthly_searches": 6600,
+          "avg_cpc_try": 38.06,
+          "top_of_page_bid_low_try": 17.46,
+          "top_of_page_bid_high_try": 99.79
+        },
+        {
+          "keyword": "araba tamiri",
+          "monthly_searches": 1900,
+          "avg_cpc_try": 54.66,
+          "top_of_page_bid_low_try": 15.23,
+          "top_of_page_bid_high_try": 96.49
+        },
+        {
+          "keyword": "oto ekspertiz",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 210.56,
+          "top_of_page_bid_low_try": 90.7,
+          "top_of_page_bid_high_try": 354.26
+        },
+        {
+          "keyword": "oto kaporta",
+          "monthly_searches": 3600,
+          "avg_cpc_try": 24.04,
+          "top_of_page_bid_low_try": 15.5,
+          "top_of_page_bid_high_try": 98.98
+        },
+        {
+          "keyword": "araç bakım",
+          "monthly_searches": 1900,
+          "avg_cpc_try": 33.36,
+          "top_of_page_bid_low_try": 12.02,
+          "top_of_page_bid_high_try": 81.95
+        },
+        {
+          "keyword": "oto elektrik",
+          "monthly_searches": 74000,
+          "avg_cpc_try": 35.46,
+          "top_of_page_bid_low_try": 17.18,
+          "top_of_page_bid_high_try": 75.38
+        },
+        {
+          "keyword": "şanzıman tamiri",
+          "monthly_searches": 880,
+          "avg_cpc_try": 55.56,
+          "top_of_page_bid_low_try": 10.18,
+          "top_of_page_bid_high_try": 65.48
+        },
+        {
+          "keyword": "oto boya",
+          "monthly_searches": 5400,
+          "avg_cpc_try": 17.4,
+          "top_of_page_bid_low_try": 7.98,
+          "top_of_page_bid_high_try": 41.03
+        }
+      ]
     },
     {
-      "keyword": "dijital pazarlama ajansı",
-      "monthly_volume": 2400,
-      "trend_yoy_pct": 19.5,
-      "avg_cpc_try": 182.1,
-      "top_bid_range_try": "76.0 - 227.0",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/performans-pazarlama-ajansi/"
+      "id": "psikolog-diyetisyen",
+      "name": "Psikolog ve Diyetisyen",
+      "avg_cpc_try": 66.24,
+      "median_cpc_try": 66.79,
+      "top_of_page_bid_low_try": 19.31,
+      "top_of_page_bid_high_try": 78.59,
+      "monthly_searches": 124900,
+      "yoy_search_change_pct": -12.6,
+      "keywords": [
+        {
+          "keyword": "psikolog",
+          "monthly_searches": 60500,
+          "avg_cpc_try": 72.6,
+          "top_of_page_bid_low_try": 20.42,
+          "top_of_page_bid_high_try": 91.02
+        },
+        {
+          "keyword": "online psikolog",
+          "monthly_searches": 9900,
+          "avg_cpc_try": 134.09,
+          "top_of_page_bid_low_try": 45.82,
+          "top_of_page_bid_high_try": 122.76
+        },
+        {
+          "keyword": "diyetisyen",
+          "monthly_searches": 33100,
+          "avg_cpc_try": 31.97,
+          "top_of_page_bid_low_try": 9.88,
+          "top_of_page_bid_high_try": 45.37
+        },
+        {
+          "keyword": "online diyetisyen",
+          "monthly_searches": 1900,
+          "avg_cpc_try": 67.85,
+          "top_of_page_bid_low_try": 21.16,
+          "top_of_page_bid_high_try": 75.25
+        },
+        {
+          "keyword": "aile danışmanı",
+          "monthly_searches": 1300,
+          "avg_cpc_try": 57.69,
+          "top_of_page_bid_low_try": 16.5,
+          "top_of_page_bid_high_try": 75.15
+        },
+        {
+          "keyword": "çocuk psikoloğu",
+          "monthly_searches": 5400,
+          "avg_cpc_try": 83.91,
+          "top_of_page_bid_low_try": 17.82,
+          "top_of_page_bid_high_try": 82.15
+        },
+        {
+          "keyword": "terapist",
+          "monthly_searches": 2900,
+          "avg_cpc_try": 65.74,
+          "top_of_page_bid_low_try": 17.64,
+          "top_of_page_bid_high_try": 68.18
+        },
+        {
+          "keyword": "pedagog",
+          "monthly_searches": 9900,
+          "avg_cpc_try": 65.38,
+          "top_of_page_bid_low_try": 18.9,
+          "top_of_page_bid_high_try": 71.79
+        }
+      ]
     },
     {
-      "keyword": "web sitesi fiyatları",
-      "monthly_volume": 1900,
-      "trend_yoy_pct": 19.4,
-      "avg_cpc_try": 164.9,
-      "top_bid_range_try": "46.0 - 131.3",
-      "intent": "transactional",
-      "target_url": "https://212medya.com.tr/hizmetler/web-tasarim-hizmeti/"
+      "id": "sigorta-finans",
+      "name": "Sigorta ve Finans",
+      "avg_cpc_try": 61.12,
+      "median_cpc_try": 74.81,
+      "top_of_page_bid_low_try": 19.41,
+      "top_of_page_bid_high_try": 57.31,
+      "monthly_searches": 646100,
+      "yoy_search_change_pct": -25.3,
+      "keywords": [
+        {
+          "keyword": "kasko",
+          "monthly_searches": 18100,
+          "avg_cpc_try": 161,
+          "top_of_page_bid_low_try": 59.63,
+          "top_of_page_bid_high_try": 189.82
+        },
+        {
+          "keyword": "trafik sigortası",
+          "monthly_searches": 49500,
+          "avg_cpc_try": 94.28,
+          "top_of_page_bid_low_try": 44.69,
+          "top_of_page_bid_high_try": 92.54
+        },
+        {
+          "keyword": "sağlık sigortası",
+          "monthly_searches": 14800,
+          "avg_cpc_try": 55.35,
+          "top_of_page_bid_low_try": 20.31,
+          "top_of_page_bid_high_try": 45.13
+        },
+        {
+          "keyword": "tamamlayıcı sağlık sigortası",
+          "monthly_searches": 40500,
+          "avg_cpc_try": 104.83,
+          "top_of_page_bid_low_try": 40.37,
+          "top_of_page_bid_high_try": 109.61
+        },
+        {
+          "keyword": "dask",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 54.29,
+          "top_of_page_bid_low_try": 21.82,
+          "top_of_page_bid_high_try": 51.74
+        },
+        {
+          "keyword": "konut kredisi",
+          "monthly_searches": 201000,
+          "avg_cpc_try": 2.45,
+          "top_of_page_bid_low_try": 1.13,
+          "top_of_page_bid_high_try": 4.1
+        },
+        {
+          "keyword": "ihtiyaç kredisi",
+          "monthly_searches": 135000,
+          "avg_cpc_try": 21.09,
+          "top_of_page_bid_low_try": 6.27,
+          "top_of_page_bid_high_try": 21.13
+        },
+        {
+          "keyword": "kredi kartı",
+          "monthly_searches": 165000,
+          "avg_cpc_try": 135.13,
+          "top_of_page_bid_low_try": 34.9,
+          "top_of_page_bid_high_try": 115.63
+        }
+      ]
     },
     {
-      "keyword": "google reklam ajansı",
-      "monthly_volume": 1600,
-      "trend_yoy_pct": 63,
-      "avg_cpc_try": 235,
-      "top_bid_range_try": "90.4 - 349.7",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/google-reklam-ajansi/"
+      "id": "dis-klinigi",
+      "name": "Diş Klinikleri",
+      "avg_cpc_try": 43.33,
+      "median_cpc_try": 41.66,
+      "top_of_page_bid_low_try": 15.76,
+      "top_of_page_bid_high_try": 90.43,
+      "monthly_searches": 177800,
+      "yoy_search_change_pct": 0.6,
+      "keywords": [
+        {
+          "keyword": "diş kliniği",
+          "monthly_searches": 33100,
+          "avg_cpc_try": 62.42,
+          "top_of_page_bid_low_try": 26.25,
+          "top_of_page_bid_high_try": 134.12
+        },
+        {
+          "keyword": "implant diş fiyatları",
+          "monthly_searches": 9900,
+          "avg_cpc_try": 35.73,
+          "top_of_page_bid_low_try": 6.5,
+          "top_of_page_bid_high_try": 27.6
+        },
+        {
+          "keyword": "diş beyazlatma",
+          "monthly_searches": 27100,
+          "avg_cpc_try": 18.89,
+          "top_of_page_bid_low_try": 4.6,
+          "top_of_page_bid_high_try": 29.74
+        },
+        {
+          "keyword": "ortodonti",
+          "monthly_searches": 18100,
+          "avg_cpc_try": 37.53,
+          "top_of_page_bid_low_try": 12.5,
+          "top_of_page_bid_high_try": 70.16
+        },
+        {
+          "keyword": "zirkonyum diş",
+          "monthly_searches": 8100,
+          "avg_cpc_try": 38.29,
+          "top_of_page_bid_low_try": 9.55,
+          "top_of_page_bid_high_try": 55.86
+        },
+        {
+          "keyword": "diş hekimi",
+          "monthly_searches": 60500,
+          "avg_cpc_try": 45.03,
+          "top_of_page_bid_low_try": 20.9,
+          "top_of_page_bid_high_try": 122.77
+        },
+        {
+          "keyword": "gülüş tasarımı",
+          "monthly_searches": 2900,
+          "avg_cpc_try": 71.92,
+          "top_of_page_bid_low_try": 12.88,
+          "top_of_page_bid_high_try": 74.29
+        },
+        {
+          "keyword": "şeffaf plak",
+          "monthly_searches": 18100,
+          "avg_cpc_try": 47,
+          "top_of_page_bid_low_try": 7.67,
+          "top_of_page_bid_high_try": 65.98
+        }
+      ]
     },
     {
-      "keyword": "sağlık turizmi reklam ajansı",
-      "monthly_volume": 1000,
-      "trend_yoy_pct": 86.8,
-      "avg_cpc_try": 413,
-      "top_bid_range_try": "92.0 - 407.5",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/saglik-turizmi-reklam-ajansi/"
+      "id": "yangin-guvenlik",
+      "name": "Yangın ve Güvenlik Ekipmanları",
+      "avg_cpc_try": 39.4,
+      "median_cpc_try": 50.47,
+      "top_of_page_bid_low_try": 10.03,
+      "top_of_page_bid_high_try": 80.25,
+      "monthly_searches": 87800,
+      "yoy_search_change_pct": -21.4,
+      "keywords": [
+        {
+          "keyword": "yangın tüpü",
+          "monthly_searches": 27100,
+          "avg_cpc_try": 33.98,
+          "top_of_page_bid_low_try": 9.48,
+          "top_of_page_bid_high_try": 47.98
+        },
+        {
+          "keyword": "yangın söndürme cihazı",
+          "monthly_searches": 1000,
+          "avg_cpc_try": 47.85,
+          "top_of_page_bid_low_try": 12.17,
+          "top_of_page_bid_high_try": 47.96
+        },
+        {
+          "keyword": "yangın dolabı",
+          "monthly_searches": 3600,
+          "avg_cpc_try": 51.08,
+          "top_of_page_bid_low_try": 20.22,
+          "top_of_page_bid_high_try": 76.38
+        },
+        {
+          "keyword": "güvenlik kamerası",
+          "monthly_searches": 33100,
+          "avg_cpc_try": 22.75,
+          "top_of_page_bid_low_try": 5.13,
+          "top_of_page_bid_high_try": 70.98
+        },
+        {
+          "keyword": "alarm sistemi",
+          "monthly_searches": 3600,
+          "avg_cpc_try": 137.55,
+          "top_of_page_bid_low_try": 28.35,
+          "top_of_page_bid_high_try": 305.48
+        },
+        {
+          "keyword": "yangın algılama sistemi",
+          "monthly_searches": 1000,
+          "avg_cpc_try": 100.61,
+          "top_of_page_bid_low_try": 26.31,
+          "top_of_page_bid_high_try": 134.04
+        },
+        {
+          "keyword": "kamera sistemi",
+          "monthly_searches": 14800,
+          "avg_cpc_try": 49.85,
+          "top_of_page_bid_low_try": 11.79,
+          "top_of_page_bid_high_try": 110.02
+        },
+        {
+          "keyword": "yangın tüpü dolumu",
+          "monthly_searches": 3600,
+          "avg_cpc_try": 61.22,
+          "top_of_page_bid_low_try": 18.36,
+          "top_of_page_bid_high_try": 58.65
+        }
+      ]
     },
     {
-      "keyword": "mobil uygulama geliştirme",
-      "monthly_volume": 1000,
-      "trend_yoy_pct": 144.4,
-      "avg_cpc_try": 165,
-      "top_bid_range_try": "44.3 - 387.3",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/mobil-uygulama-gelistirme/"
+      "id": "organizasyon",
+      "name": "Düğün ve Organizasyon",
+      "avg_cpc_try": 28.25,
+      "median_cpc_try": 27.88,
+      "top_of_page_bid_low_try": 9.76,
+      "top_of_page_bid_high_try": 44.65,
+      "monthly_searches": 114800,
+      "yoy_search_change_pct": -10,
+      "keywords": [
+        {
+          "keyword": "düğün salonu",
+          "monthly_searches": 74000,
+          "avg_cpc_try": 14.23,
+          "top_of_page_bid_low_try": 6.74,
+          "top_of_page_bid_high_try": 35.31
+        },
+        {
+          "keyword": "düğün organizasyonu",
+          "monthly_searches": 2400,
+          "avg_cpc_try": 29.96,
+          "top_of_page_bid_low_try": 8.06,
+          "top_of_page_bid_high_try": 44.8
+        },
+        {
+          "keyword": "catering",
+          "monthly_searches": 14800,
+          "avg_cpc_try": 108.78,
+          "top_of_page_bid_low_try": 29.82,
+          "top_of_page_bid_high_try": 114.28
+        },
+        {
+          "keyword": "kır düğünü",
+          "monthly_searches": 6600,
+          "avg_cpc_try": 14.16,
+          "top_of_page_bid_low_try": 5.66,
+          "top_of_page_bid_high_try": 30.59
+        },
+        {
+          "keyword": "doğum günü organizasyonu",
+          "monthly_searches": 3600,
+          "avg_cpc_try": 35.29,
+          "top_of_page_bid_low_try": 9.47,
+          "top_of_page_bid_high_try": 29.66
+        },
+        {
+          "keyword": "kına organizasyonu",
+          "monthly_searches": 2400,
+          "avg_cpc_try": 25.8,
+          "top_of_page_bid_low_try": 8.27,
+          "top_of_page_bid_high_try": 30.84
+        },
+        {
+          "keyword": "düğün fotoğrafçısı",
+          "monthly_searches": 4400,
+          "avg_cpc_try": 34.32,
+          "top_of_page_bid_low_try": 8.18,
+          "top_of_page_bid_high_try": 42.48
+        },
+        {
+          "keyword": "nikah salonu",
+          "monthly_searches": 6600,
+          "avg_cpc_try": 11.25,
+          "top_of_page_bid_low_try": 5.19,
+          "top_of_page_bid_high_try": 21.85
+        }
+      ]
     },
     {
-      "keyword": "google ads uzmanı",
-      "monthly_volume": 720,
-      "trend_yoy_pct": 37.4,
-      "avg_cpc_try": 257.3,
-      "top_bid_range_try": "81.9 - 226.1",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/google-reklam-ajansi/"
+      "id": "turizm-otel",
+      "name": "Turizm ve Konaklama",
+      "avg_cpc_try": 24.37,
+      "median_cpc_try": 21.51,
+      "top_of_page_bid_low_try": 8.39,
+      "top_of_page_bid_high_try": 28.93,
+      "monthly_searches": 809200,
+      "yoy_search_change_pct": 1,
+      "keywords": [
+        {
+          "keyword": "butik otel",
+          "monthly_searches": 9900,
+          "avg_cpc_try": 24.4,
+          "top_of_page_bid_low_try": 9.9,
+          "top_of_page_bid_high_try": 29.27
+        },
+        {
+          "keyword": "kapadokya turu",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 18.98,
+          "top_of_page_bid_low_try": 3.96,
+          "top_of_page_bid_high_try": 18.72
+        },
+        {
+          "keyword": "tatil köyü",
+          "monthly_searches": 4400,
+          "avg_cpc_try": 18.75,
+          "top_of_page_bid_low_try": 8.72,
+          "top_of_page_bid_high_try": 12.35
+        },
+        {
+          "keyword": "her şey dahil otel",
+          "monthly_searches": 40500,
+          "avg_cpc_try": 21.1,
+          "top_of_page_bid_low_try": 5.09,
+          "top_of_page_bid_high_try": 20.4
+        },
+        {
+          "keyword": "balayı otelleri",
+          "monthly_searches": 14800,
+          "avg_cpc_try": 21.91,
+          "top_of_page_bid_low_try": 8.11,
+          "top_of_page_bid_high_try": 19.37
+        },
+        {
+          "keyword": "yurt dışı turları",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 9.58,
+          "top_of_page_bid_low_try": 3.03,
+          "top_of_page_bid_high_try": 11.7
+        },
+        {
+          "keyword": "vize başvurusu",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 30.03,
+          "top_of_page_bid_low_try": 7.16,
+          "top_of_page_bid_high_try": 28.56
+        },
+        {
+          "keyword": "otel",
+          "monthly_searches": 673000,
+          "avg_cpc_try": 25.14,
+          "top_of_page_bid_low_try": 8.93,
+          "top_of_page_bid_high_try": 30.68
+        }
+      ]
     },
     {
-      "keyword": "youtube reklam verme",
-      "monthly_volume": 720,
-      "trend_yoy_pct": 18,
-      "avg_cpc_try": 579.2,
-      "top_bid_range_try": "37.4 - 17213.1",
-      "intent": "transactional",
-      "target_url": "https://212medya.com.tr/hizmetler/youtube-reklam-verme/"
+      "id": "spor-salonu",
+      "name": "Spor Salonu ve Pilates",
+      "avg_cpc_try": 22.95,
+      "median_cpc_try": 23.11,
+      "top_of_page_bid_low_try": 13.08,
+      "top_of_page_bid_high_try": 57.45,
+      "monthly_searches": 440800,
+      "yoy_search_change_pct": 5.3,
+      "keywords": [
+        {
+          "keyword": "spor salonu",
+          "monthly_searches": 201000,
+          "avg_cpc_try": 24.41,
+          "top_of_page_bid_low_try": 15.13,
+          "top_of_page_bid_high_try": 73.95
+        },
+        {
+          "keyword": "pilates",
+          "monthly_searches": 110000,
+          "avg_cpc_try": 21.01,
+          "top_of_page_bid_low_try": 12.11,
+          "top_of_page_bid_high_try": 41.11
+        },
+        {
+          "keyword": "reformer pilates",
+          "monthly_searches": 40500,
+          "avg_cpc_try": 26.54,
+          "top_of_page_bid_low_try": 9.87,
+          "top_of_page_bid_high_try": 35.28
+        },
+        {
+          "keyword": "personal trainer",
+          "monthly_searches": 4400,
+          "avg_cpc_try": 38.88,
+          "top_of_page_bid_low_try": 14.79,
+          "top_of_page_bid_high_try": 62.27
+        },
+        {
+          "keyword": "yoga",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 21.8,
+          "top_of_page_bid_low_try": 14.06,
+          "top_of_page_bid_high_try": 83.89
+        },
+        {
+          "keyword": "fitness salonu",
+          "monthly_searches": 14800,
+          "avg_cpc_try": 30.16,
+          "top_of_page_bid_low_try": 14.25,
+          "top_of_page_bid_high_try": 72.03
+        },
+        {
+          "keyword": "crossfit",
+          "monthly_searches": 14800,
+          "avg_cpc_try": 17.26,
+          "top_of_page_bid_low_try": 12.77,
+          "top_of_page_bid_high_try": 30.11
+        },
+        {
+          "keyword": "kickboks",
+          "monthly_searches": 33100,
+          "avg_cpc_try": 14.07,
+          "top_of_page_bid_low_try": 6.53,
+          "top_of_page_bid_high_try": 26.06
+        }
+      ]
     },
     {
-      "keyword": "meta reklam verme",
-      "monthly_volume": 590,
-      "trend_yoy_pct": 38,
-      "avg_cpc_try": 310.4,
-      "top_bid_range_try": "34.2 - 384.1",
-      "intent": "transactional",
-      "target_url": "https://212medya.com.tr/hizmetler/facebook-reklam-verme/"
+      "id": "kuafor-guzellik",
+      "name": "Kuaför ve Güzellik Salonları",
+      "avg_cpc_try": 21.92,
+      "median_cpc_try": 24.2,
+      "top_of_page_bid_low_try": 11.06,
+      "top_of_page_bid_high_try": 47.13,
+      "monthly_searches": 436600,
+      "yoy_search_change_pct": 6.5,
+      "keywords": [
+        {
+          "keyword": "kuaför",
+          "monthly_searches": 301000,
+          "avg_cpc_try": 17.41,
+          "top_of_page_bid_low_try": 10.66,
+          "top_of_page_bid_high_try": 43.84
+        },
+        {
+          "keyword": "güzellik merkezi",
+          "monthly_searches": 33100,
+          "avg_cpc_try": 38.63,
+          "top_of_page_bid_low_try": 14.9,
+          "top_of_page_bid_high_try": 69.55
+        },
+        {
+          "keyword": "protez tırnak",
+          "monthly_searches": 49500,
+          "avg_cpc_try": 34.31,
+          "top_of_page_bid_low_try": 13.29,
+          "top_of_page_bid_high_try": 55.82
+        },
+        {
+          "keyword": "kirpik lifting",
+          "monthly_searches": 18100,
+          "avg_cpc_try": 24.51,
+          "top_of_page_bid_low_try": 8.75,
+          "top_of_page_bid_high_try": 35.62
+        },
+        {
+          "keyword": "cilt bakımı",
+          "monthly_searches": 14800,
+          "avg_cpc_try": 35.82,
+          "top_of_page_bid_low_try": 8.62,
+          "top_of_page_bid_high_try": 50.99
+        },
+        {
+          "keyword": "kalıcı makyaj",
+          "monthly_searches": 2400,
+          "avg_cpc_try": 23.88,
+          "top_of_page_bid_low_try": 8.79,
+          "top_of_page_bid_high_try": 29.72
+        },
+        {
+          "keyword": "manikür",
+          "monthly_searches": 14800,
+          "avg_cpc_try": 18.78,
+          "top_of_page_bid_low_try": 9.86,
+          "top_of_page_bid_high_try": 51.59
+        },
+        {
+          "keyword": "saç boyama",
+          "monthly_searches": 2900,
+          "avg_cpc_try": 15.52,
+          "top_of_page_bid_low_try": 5.55,
+          "top_of_page_bid_high_try": 28
+        }
+      ]
     },
     {
-      "keyword": "web sitesi yaptırma",
-      "monthly_volume": 590,
-      "trend_yoy_pct": 130.1,
-      "avg_cpc_try": 260,
-      "top_bid_range_try": "76.5 - 268.0",
-      "intent": "transactional",
-      "target_url": "https://212medya.com.tr/hizmetler/web-tasarim-hizmeti/"
+      "id": "veteriner-pet",
+      "name": "Veteriner ve Evcil Hayvan",
+      "avg_cpc_try": 19.2,
+      "median_cpc_try": 22.88,
+      "top_of_page_bid_low_try": 7.46,
+      "top_of_page_bid_high_try": 26.9,
+      "monthly_searches": 523700,
+      "yoy_search_change_pct": -0.1,
+      "keywords": [
+        {
+          "keyword": "veteriner",
+          "monthly_searches": 201000,
+          "avg_cpc_try": 24.94,
+          "top_of_page_bid_low_try": 9.44,
+          "top_of_page_bid_high_try": 37.68
+        },
+        {
+          "keyword": "veteriner kliniği",
+          "monthly_searches": 33100,
+          "avg_cpc_try": 24.3,
+          "top_of_page_bid_low_try": 9.08,
+          "top_of_page_bid_high_try": 35.64
+        },
+        {
+          "keyword": "kedi maması",
+          "monthly_searches": 60500,
+          "avg_cpc_try": 21.15,
+          "top_of_page_bid_low_try": 6.13,
+          "top_of_page_bid_high_try": 22.34
+        },
+        {
+          "keyword": "köpek maması",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 24.07,
+          "top_of_page_bid_low_try": 5.73,
+          "top_of_page_bid_high_try": 25.39
+        },
+        {
+          "keyword": "kedi kısırlaştırma",
+          "monthly_searches": 2400,
+          "avg_cpc_try": 21.68,
+          "top_of_page_bid_low_try": 3.53,
+          "top_of_page_bid_high_try": 25.48
+        },
+        {
+          "keyword": "pet shop",
+          "monthly_searches": 201000,
+          "avg_cpc_try": 11.3,
+          "top_of_page_bid_low_try": 5.89,
+          "top_of_page_bid_high_try": 16.23
+        },
+        {
+          "keyword": "köpek eğitimi",
+          "monthly_searches": 1900,
+          "avg_cpc_try": 46.59,
+          "top_of_page_bid_low_try": 9.33,
+          "top_of_page_bid_high_try": 45.82
+        },
+        {
+          "keyword": "evcil hayvan sigortası",
+          "monthly_searches": 1600,
+          "avg_cpc_try": 6.6,
+          "top_of_page_bid_low_try": 1.17,
+          "top_of_page_bid_high_try": 6.94
+        }
+      ]
     },
     {
-      "keyword": "google reklam uzmanı",
-      "monthly_volume": 480,
-      "trend_yoy_pct": 214.8,
-      "avg_cpc_try": 400.8,
-      "top_bid_range_try": "81.8 - 655.7",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/google-reklam-ajansi/"
+      "id": "insaat-tadilat",
+      "name": "İnşaat, Tadilat ve İç Mimarlık",
+      "avg_cpc_try": 18.19,
+      "median_cpc_try": 43.98,
+      "top_of_page_bid_low_try": 4.8,
+      "top_of_page_bid_high_try": 26.26,
+      "monthly_searches": 208480,
+      "yoy_search_change_pct": -21.9,
+      "keywords": [
+        {
+          "keyword": "ev tadilatı",
+          "monthly_searches": 1900,
+          "avg_cpc_try": 114.94,
+          "top_of_page_bid_low_try": 32.3,
+          "top_of_page_bid_high_try": 186
+        },
+        {
+          "keyword": "mutfak dolabı",
+          "monthly_searches": 74000,
+          "avg_cpc_try": 14.85,
+          "top_of_page_bid_low_try": 3.99,
+          "top_of_page_bid_high_try": 27.07
+        },
+        {
+          "keyword": "banyo tadilatı",
+          "monthly_searches": 1900,
+          "avg_cpc_try": 80.69,
+          "top_of_page_bid_low_try": 19.16,
+          "top_of_page_bid_high_try": 101.54
+        },
+        {
+          "keyword": "anahtar teslim tadilat",
+          "monthly_searches": 480,
+          "avg_cpc_try": 133.88,
+          "top_of_page_bid_low_try": 40.27,
+          "top_of_page_bid_high_try": 151.4
+        },
+        {
+          "keyword": "iç mimar",
+          "monthly_searches": 12100,
+          "avg_cpc_try": 56.33,
+          "top_of_page_bid_low_try": 15.75,
+          "top_of_page_bid_high_try": 88.39
+        },
+        {
+          "keyword": "prefabrik ev",
+          "monthly_searches": 90500,
+          "avg_cpc_try": 9.27,
+          "top_of_page_bid_low_try": 2.6,
+          "top_of_page_bid_high_try": 9.4
+        },
+        {
+          "keyword": "çelik ev",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 25.51,
+          "top_of_page_bid_low_try": 3.57,
+          "top_of_page_bid_high_try": 24.2
+        },
+        {
+          "keyword": "mimarlık ofisi",
+          "monthly_searches": 5400,
+          "avg_cpc_try": 31.63,
+          "top_of_page_bid_low_try": 15.23,
+          "top_of_page_bid_high_try": 72.98
+        }
+      ]
     },
     {
-      "keyword": "google ads ajansı",
-      "monthly_volume": 480,
-      "trend_yoy_pct": 95.7,
-      "avg_cpc_try": 685.6,
-      "top_bid_range_try": "81.9 - 525.7",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/google-reklam-ajansi/"
+      "id": "e-ticaret",
+      "name": "E-ticaret ve Perakende",
+      "avg_cpc_try": 12.91,
+      "median_cpc_try": 10.11,
+      "top_of_page_bid_low_try": 3.72,
+      "top_of_page_bid_high_try": 14.74,
+      "monthly_searches": 339200,
+      "yoy_search_change_pct": -12.2,
+      "keywords": [
+        {
+          "keyword": "çiçek siparişi",
+          "monthly_searches": 14800,
+          "avg_cpc_try": 60.48,
+          "top_of_page_bid_low_try": 17.27,
+          "top_of_page_bid_high_try": 69.59
+        },
+        {
+          "keyword": "online çiçek",
+          "monthly_searches": 1000,
+          "avg_cpc_try": 75.06,
+          "top_of_page_bid_low_try": 19.48,
+          "top_of_page_bid_high_try": 73.93
+        },
+        {
+          "keyword": "kadın elbise",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 8.39,
+          "top_of_page_bid_low_try": 2.23,
+          "top_of_page_bid_high_try": 12.01
+        },
+        {
+          "keyword": "spor ayakkabı",
+          "monthly_searches": 74000,
+          "avg_cpc_try": 10.52,
+          "top_of_page_bid_low_try": 4.12,
+          "top_of_page_bid_high_try": 10.99
+        },
+        {
+          "keyword": "kol saati",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 7.48,
+          "top_of_page_bid_low_try": 1.74,
+          "top_of_page_bid_high_try": 8.25
+        },
+        {
+          "keyword": "parfüm",
+          "monthly_searches": 74000,
+          "avg_cpc_try": 9.69,
+          "top_of_page_bid_low_try": 2.97,
+          "top_of_page_bid_high_try": 13.85
+        },
+        {
+          "keyword": "doğum günü hediyesi",
+          "monthly_searches": 40500,
+          "avg_cpc_try": 21.77,
+          "top_of_page_bid_low_try": 5.04,
+          "top_of_page_bid_high_try": 22.03
+        },
+        {
+          "keyword": "bebek arabası",
+          "monthly_searches": 90500,
+          "avg_cpc_try": 7.49,
+          "top_of_page_bid_low_try": 1.86,
+          "top_of_page_bid_high_try": 7.9
+        }
+      ]
     },
     {
-      "keyword": "google ads danışmanlığı",
-      "monthly_volume": 480,
-      "trend_yoy_pct": 42,
-      "avg_cpc_try": 322.5,
-      "top_bid_range_try": "66.3 - 1698.2",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/google-reklam-ajansi/"
-    },
-    {
-      "keyword": "performans pazarlama ajansı",
-      "monthly_volume": 480,
-      "trend_yoy_pct": 28.5,
-      "avg_cpc_try": 236.7,
-      "top_bid_range_try": "106.6 - 256.6",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/performans-pazarlama-ajansi/"
-    },
-    {
-      "keyword": "e ticaret danışmanlığı",
-      "monthly_volume": 390,
-      "trend_yoy_pct": 66.7,
-      "avg_cpc_try": 178.9,
-      "top_bid_range_try": "58.1 - 158.0",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/eticaret-danismanligi/"
-    },
-    {
-      "keyword": "tiktok reklam verme",
-      "monthly_volume": 390,
-      "trend_yoy_pct": 42.9,
-      "avg_cpc_try": 267.5,
-      "top_bid_range_try": "30.8 - 490.0",
-      "intent": "transactional",
-      "target_url": "https://212medya.com.tr/hizmetler/tiktok-reklam-verme/"
-    },
-    {
-      "keyword": "geo seo (üretken yapay zeka seo)",
-      "monthly_volume": 367,
-      "trend_yoy_pct": 115.7,
-      "avg_cpc_try": 112,
-      "top_bid_range_try": "45.0 - 180.0",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/yapay-zeka-seo-geo/"
-    },
-    {
-      "keyword": "yapay zeka seo",
-      "monthly_volume": 320,
-      "trend_yoy_pct": 159.5,
-      "avg_cpc_try": 98.5,
-      "top_bid_range_try": "40.0 - 165.0",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/yapay-zeka-seo-geo/"
-    },
-    {
-      "keyword": "chatgpt reklam verme",
-      "monthly_volume": 393,
-      "trend_yoy_pct": 3833.3,
-      "avg_cpc_try": 110,
-      "top_bid_range_try": "42.0 - 190.0",
-      "intent": "transactional",
-      "target_url": "https://212medya.com.tr/hizmetler/chatgpt-reklam-verme/"
-    },
-    {
-      "keyword": "kurumsal seo ajansı",
-      "monthly_volume": 240,
-      "trend_yoy_pct": 133.3,
-      "avg_cpc_try": 245,
-      "top_bid_range_try": "95.0 - 310.0",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/kurumsal-seo-hizmeti/"
-    },
-    {
-      "keyword": "meta reklam ajansı",
-      "monthly_volume": 173,
-      "trend_yoy_pct": 23.8,
-      "avg_cpc_try": 185,
-      "top_bid_range_try": "45.0 - 290.0",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/facebook-reklam-verme/"
-    },
-    {
-      "keyword": "linkedin reklam verme",
-      "monthly_volume": 90,
-      "trend_yoy_pct": 31.2,
-      "avg_cpc_try": 274.8,
-      "top_bid_range_try": "26.4 - 370.7",
-      "intent": "transactional",
-      "target_url": "https://212medya.com.tr/hizmetler/linkedin-reklam-verme/"
-    },
-    {
-      "keyword": "google ads hesap analizi",
-      "monthly_volume": 90,
-      "trend_yoy_pct": 33.3,
-      "avg_cpc_try": 396.4,
-      "top_bid_range_try": "45.9 - 233.4",
-      "intent": "commercial",
-      "target_url": "https://212medya.com.tr/hizmetler/google-ads-hesap-analizi/"
+      "id": "emlak",
+      "name": "Emlak ve Konut Projeleri",
+      "avg_cpc_try": 6.94,
+      "median_cpc_try": 13.3,
+      "top_of_page_bid_low_try": 1.47,
+      "top_of_page_bid_high_try": 11.17,
+      "monthly_searches": 180390,
+      "yoy_search_change_pct": -14.4,
+      "keywords": [
+        {
+          "keyword": "satılık daire",
+          "monthly_searches": 49500,
+          "avg_cpc_try": 6.12,
+          "top_of_page_bid_low_try": 1.18,
+          "top_of_page_bid_high_try": 12.86
+        },
+        {
+          "keyword": "emlak ofisi",
+          "monthly_searches": 3600,
+          "avg_cpc_try": 9.87,
+          "top_of_page_bid_low_try": 1.77,
+          "top_of_page_bid_high_try": 27.99
+        },
+        {
+          "keyword": "yeni konut projeleri",
+          "monthly_searches": 390,
+          "avg_cpc_try": 29.51,
+          "top_of_page_bid_low_try": 11.89,
+          "top_of_page_bid_high_try": 47.9
+        },
+        {
+          "keyword": "satılık villa",
+          "monthly_searches": 9900,
+          "avg_cpc_try": 13.54,
+          "top_of_page_bid_low_try": 1.63,
+          "top_of_page_bid_high_try": 19.8
+        },
+        {
+          "keyword": "satılık arsa",
+          "monthly_searches": 22200,
+          "avg_cpc_try": 13.07,
+          "top_of_page_bid_low_try": 1.15,
+          "top_of_page_bid_high_try": 24.36
+        },
+        {
+          "keyword": "gayrimenkul danışmanı",
+          "monthly_searches": 1900,
+          "avg_cpc_try": 21.88,
+          "top_of_page_bid_low_try": 7.15,
+          "top_of_page_bid_high_try": 42.43
+        },
+        {
+          "keyword": "kiralık daire",
+          "monthly_searches": 90500,
+          "avg_cpc_try": 3.53,
+          "top_of_page_bid_low_try": 1.16,
+          "top_of_page_bid_high_try": 3.44
+        },
+        {
+          "keyword": "konut projeleri",
+          "monthly_searches": 2400,
+          "avg_cpc_try": 48.42,
+          "top_of_page_bid_low_try": 14.9,
+          "top_of_page_bid_high_try": 54.61
+        }
+      ]
     }
   ],
-  "sector_benchmarks_2026": [
-    {
-      "sector_id": "saglik-turizmi",
-      "sector_name": "Sağlık Turizmi (Saç Ekimi, Diş, Estetik — UK/DE/GCC/US)",
-      "google_ads_avg_cpc_try": 185,
-      "meta_ads_avg_cpl_try": 640,
-      "avg_conversion_rate_pct": 6.2,
-      "target_roas": 7.5,
-      "recommended_min_budget_try": 75000,
-      "service_url": "https://212medya.com.tr/hizmetler/saglik-turizmi-reklam-ajansi/"
-    },
-    {
-      "sector_id": "e-ticaret-perakende",
-      "sector_name": "E-Ticaret & Perakende (PMax, Google Shopping, Meta Advantage+)",
-      "google_ads_avg_cpc_try": 18.5,
-      "meta_ads_avg_cpl_try": 145,
-      "avg_conversion_rate_pct": 3.4,
-      "target_roas": 6.8,
-      "recommended_min_budget_try": 50000,
-      "service_url": "https://212medya.com.tr/hizmetler/eticaret-danismanligi/"
-    },
-    {
-      "sector_id": "b2b-sanayi-ihracat",
-      "sector_name": "B2B Üretim, Makine, Savunma ve İhracat Pazarlaması",
-      "google_ads_avg_cpc_try": 92,
-      "meta_ads_avg_cpl_try": 490,
-      "avg_conversion_rate_pct": 4.8,
-      "target_roas": 9.2,
-      "recommended_min_budget_try": 60000,
-      "service_url": "https://212medya.com.tr/hizmetler/yurtdisina-reklam-verme/"
-    },
-    {
-      "sector_id": "doktor-klinik-hastane",
-      "sector_name": "Doktor Muayenehanesi, Diş Polikliniği ve Özel Sağlık Merkezi",
-      "google_ads_avg_cpc_try": 68,
-      "meta_ads_avg_cpl_try": 280,
-      "avg_conversion_rate_pct": 8.5,
-      "target_roas": 6.5,
-      "recommended_min_budget_try": 35000,
-      "service_url": "https://212medya.com.tr/hizmetler/doktor-klinik-web-sitesi-yazilimi/"
-    },
-    {
-      "sector_id": "hukuk-avukat-danismanlik",
-      "sector_name": "Avukat, Hukuk Bürosu ve Kurumsal Mali/Yönetim Danışmanlığı",
-      "google_ads_avg_cpc_try": 74,
-      "meta_ads_avg_cpl_try": 320,
-      "avg_conversion_rate_pct": 7.4,
-      "target_roas": 6,
-      "recommended_min_budget_try": 30000,
-      "service_url": "https://212medya.com.tr/hizmetler/avukat-hukuk-burosu-web-sitesi-yazilimi/"
-    },
-    {
-      "sector_id": "emlak-gayrimenkul-insaat",
-      "sector_name": "Emlak Ofisi, Gayrimenkul Projeleri ve Mimarlık / İnşaat",
-      "google_ads_avg_cpc_try": 54,
-      "meta_ads_avg_cpl_try": 310,
-      "avg_conversion_rate_pct": 5.5,
-      "target_roas": 8.4,
-      "recommended_min_budget_try": 45000,
-      "service_url": "https://212medya.com.tr/hizmetler/emlak-web-sitesi-crm-yazilimi/"
-    },
-    {
-      "sector_id": "otomotiv-oto-servis-ekspertiz",
-      "sector_name": "Oto Servis, Oto Ekspertiz, PPF Kaplama ve Yedek Parça",
-      "google_ads_avg_cpc_try": 38,
-      "meta_ads_avg_cpl_try": 190,
-      "avg_conversion_rate_pct": 11.2,
-      "target_roas": 7.2,
-      "recommended_min_budget_try": 30000,
-      "service_url": "https://212medya.com.tr/hizmetler/oto-servis-ekspertiz-yikama-yazilimi/"
-    },
-    {
-      "sector_id": "psikolog-diyetisyen-terapi",
-      "sector_name": "Psikolog, Psikiyatri, Diyetisyen ve Beslenme Danışmanlığı",
-      "google_ads_avg_cpc_try": 46,
-      "meta_ads_avg_cpl_try": 215,
-      "avg_conversion_rate_pct": 9.1,
-      "target_roas": 5.8,
-      "recommended_min_budget_try": 25000,
-      "service_url": "https://212medya.com.tr/hizmetler/psikolog-web-sitesi-yazilimi/"
-    },
-    {
-      "sector_id": "guzellik-merkezi-kuafor-spor",
-      "sector_name": "Güzellik Salonu, Lazer Epilasyon, Kuaför ve Spor Salonu",
-      "google_ads_avg_cpc_try": 32,
-      "meta_ads_avg_cpl_try": 160,
-      "avg_conversion_rate_pct": 10.4,
-      "target_roas": 6.2,
-      "recommended_min_budget_try": 25000,
-      "service_url": "https://212medya.com.tr/hizmetler/kuafor-guzellik-salonu-web-sitesi-yazilimi/"
-    },
-    {
-      "sector_id": "saas-yazilim-mobil-uygulama",
-      "sector_name": "SaaS, B2B Yazılım, Mobil Uygulama (iOS / Android) & Teknoloji",
-      "google_ads_avg_cpc_try": 82,
-      "meta_ads_avg_cpl_try": 270,
-      "avg_conversion_rate_pct": 5.9,
-      "target_roas": 6.9,
-      "recommended_min_budget_try": 50000,
-      "service_url": "https://212medya.com.tr/hizmetler/mobil-uygulama-gelistirme/"
-    }
-  ]
+  "managed_accounts_actuals": {
+    "description": "212 Medya'nın yönettiği hesaplardaki arama kampanyalarının toplamı; hesap/sektör adı yok, en az 100 tıklı hesaplar.",
+    "period": [
+      "2026-09-15",
+      "2026-12-13"
+    ],
+    "accounts": 12,
+    "clicks": 18075,
+    "avg_cpc_try": 26.82,
+    "median_account_cpc_try": 21.56,
+    "account_cpc_quartiles_try": [
+      12.56,
+      21.56,
+      54.83
+    ],
+    "median_ctr_pct": 6.32,
+    "median_conversion_rate_pct": 2.82
+  },
+  "keyword_planner_agency_queries": {
+    "source": "Google Ads Keyword Planner, Türkiye, Ekim 2026 ölçümü (dijital pazarlama hizmet aramaları)",
+    "rows": [
+      {
+        "keyword": "seo ajansı",
+        "monthly_volume": 8100,
+        "trend_yoy_pct": 24.5,
+        "avg_cpc_try": 221.5,
+        "top_bid_range_try": "95.3 - 256.5",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/seo-ajansi/"
+      },
+      {
+        "keyword": "reklam yöneticisi",
+        "monthly_volume": 8100,
+        "trend_yoy_pct": 39.4,
+        "avg_cpc_try": 142,
+        "top_bid_range_try": "34.5 - 874.1",
+        "intent": "transactional",
+        "target_url": "https://212medya.com.tr/facebook-reklam-verme/"
+      },
+      {
+        "keyword": "reklam ajansı",
+        "monthly_volume": 6600,
+        "trend_yoy_pct": 18,
+        "avg_cpc_try": 113,
+        "top_bid_range_try": "30.7 - 128.5",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/"
+      },
+      {
+        "keyword": "google reklam verme",
+        "monthly_volume": 5400,
+        "trend_yoy_pct": 15.2,
+        "avg_cpc_try": 384.9,
+        "top_bid_range_try": "81.3 - 10857.5",
+        "intent": "transactional",
+        "target_url": "https://212medya.com.tr/google-reklam-verme/"
+      },
+      {
+        "keyword": "instagram reklam verme",
+        "monthly_volume": 5400,
+        "trend_yoy_pct": 21,
+        "avg_cpc_try": 107.9,
+        "top_bid_range_try": "21.4 - 97.3",
+        "intent": "transactional",
+        "target_url": "https://212medya.com.tr/instagram-reklam-verme/"
+      },
+      {
+        "keyword": "meta reklamları",
+        "monthly_volume": 4400,
+        "trend_yoy_pct": 50,
+        "avg_cpc_try": 246.5,
+        "top_bid_range_try": "35.3 - 637.5",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/facebook-reklam-verme/"
+      },
+      {
+        "keyword": "web tasarım ajansı",
+        "monthly_volume": 4400,
+        "trend_yoy_pct": 12,
+        "avg_cpc_try": 179.3,
+        "top_bid_range_try": "59.7 - 214.7",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/web-tasarim-hizmeti/"
+      },
+      {
+        "keyword": "kurumsal web tasarım",
+        "monthly_volume": 2900,
+        "trend_yoy_pct": 44,
+        "avg_cpc_try": 155.6,
+        "top_bid_range_try": "62.9 - 255.4",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/web-tasarim-hizmeti/"
+      },
+      {
+        "keyword": "dijital pazarlama ajansı",
+        "monthly_volume": 2400,
+        "trend_yoy_pct": 19.5,
+        "avg_cpc_try": 182.1,
+        "top_bid_range_try": "76.0 - 227.0",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/performans-pazarlama-ajansi/"
+      },
+      {
+        "keyword": "web sitesi fiyatları",
+        "monthly_volume": 1900,
+        "trend_yoy_pct": 19.4,
+        "avg_cpc_try": 164.9,
+        "top_bid_range_try": "46.0 - 131.3",
+        "intent": "transactional",
+        "target_url": "https://212medya.com.tr/web-tasarim-hizmeti/"
+      },
+      {
+        "keyword": "google reklam ajansı",
+        "monthly_volume": 1600,
+        "trend_yoy_pct": 63,
+        "avg_cpc_try": 235,
+        "top_bid_range_try": "90.4 - 349.7",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/google-reklam-ajansi/"
+      },
+      {
+        "keyword": "sağlık turizmi reklam ajansı",
+        "monthly_volume": 1000,
+        "trend_yoy_pct": 86.8,
+        "avg_cpc_try": 413,
+        "top_bid_range_try": "92.0 - 407.5",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/saglik-turizmi-reklam-ajansi/"
+      },
+      {
+        "keyword": "mobil uygulama geliştirme",
+        "monthly_volume": 1000,
+        "trend_yoy_pct": 144.4,
+        "avg_cpc_try": 165,
+        "top_bid_range_try": "44.3 - 387.3",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/mobil-uygulama-gelistirme/"
+      },
+      {
+        "keyword": "google ads uzmanı",
+        "monthly_volume": 720,
+        "trend_yoy_pct": 37.4,
+        "avg_cpc_try": 257.3,
+        "top_bid_range_try": "81.9 - 226.1",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/google-reklam-ajansi/"
+      },
+      {
+        "keyword": "youtube reklam verme",
+        "monthly_volume": 720,
+        "trend_yoy_pct": 18,
+        "avg_cpc_try": 579.2,
+        "top_bid_range_try": "37.4 - 17213.1",
+        "intent": "transactional",
+        "target_url": "https://212medya.com.tr/youtube-reklam-verme/"
+      },
+      {
+        "keyword": "meta reklam verme",
+        "monthly_volume": 590,
+        "trend_yoy_pct": 38,
+        "avg_cpc_try": 310.4,
+        "top_bid_range_try": "34.2 - 384.1",
+        "intent": "transactional",
+        "target_url": "https://212medya.com.tr/facebook-reklam-verme/"
+      },
+      {
+        "keyword": "web sitesi yaptırma",
+        "monthly_volume": 590,
+        "trend_yoy_pct": 130.1,
+        "avg_cpc_try": 260,
+        "top_bid_range_try": "76.5 - 268.0",
+        "intent": "transactional",
+        "target_url": "https://212medya.com.tr/web-tasarim-hizmeti/"
+      },
+      {
+        "keyword": "google reklam uzmanı",
+        "monthly_volume": 480,
+        "trend_yoy_pct": 214.8,
+        "avg_cpc_try": 400.8,
+        "top_bid_range_try": "81.8 - 655.7",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/google-reklam-ajansi/"
+      },
+      {
+        "keyword": "google ads ajansı",
+        "monthly_volume": 480,
+        "trend_yoy_pct": 95.7,
+        "avg_cpc_try": 685.6,
+        "top_bid_range_try": "81.9 - 525.7",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/google-reklam-ajansi/"
+      },
+      {
+        "keyword": "google ads danışmanlığı",
+        "monthly_volume": 480,
+        "trend_yoy_pct": 42,
+        "avg_cpc_try": 322.5,
+        "top_bid_range_try": "66.3 - 1698.2",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/google-reklam-ajansi/"
+      },
+      {
+        "keyword": "performans pazarlama ajansı",
+        "monthly_volume": 480,
+        "trend_yoy_pct": 28.5,
+        "avg_cpc_try": 236.7,
+        "top_bid_range_try": "106.6 - 256.6",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/performans-pazarlama-ajansi/"
+      },
+      {
+        "keyword": "e ticaret danışmanlığı",
+        "monthly_volume": 390,
+        "trend_yoy_pct": 66.7,
+        "avg_cpc_try": 178.9,
+        "top_bid_range_try": "58.1 - 158.0",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/eticaret-danismanligi/"
+      },
+      {
+        "keyword": "tiktok reklam verme",
+        "monthly_volume": 390,
+        "trend_yoy_pct": 42.9,
+        "avg_cpc_try": 267.5,
+        "top_bid_range_try": "30.8 - 490.0",
+        "intent": "transactional",
+        "target_url": "https://212medya.com.tr/tiktok-reklam-verme/"
+      },
+      {
+        "keyword": "geo seo (üretken yapay zeka seo)",
+        "monthly_volume": 367,
+        "trend_yoy_pct": 115.7,
+        "avg_cpc_try": 112,
+        "top_bid_range_try": "45.0 - 180.0",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/geo-ajansi/"
+      },
+      {
+        "keyword": "yapay zeka seo",
+        "monthly_volume": 320,
+        "trend_yoy_pct": 159.5,
+        "avg_cpc_try": 98.5,
+        "top_bid_range_try": "40.0 - 165.0",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/geo-ajansi/"
+      },
+      {
+        "keyword": "chatgpt reklam verme",
+        "monthly_volume": 393,
+        "trend_yoy_pct": 3833.3,
+        "avg_cpc_try": 110,
+        "top_bid_range_try": "42.0 - 190.0",
+        "intent": "transactional",
+        "target_url": "https://212medya.com.tr/chatgpt-reklam-verme/"
+      },
+      {
+        "keyword": "kurumsal seo ajansı",
+        "monthly_volume": 240,
+        "trend_yoy_pct": 133.3,
+        "avg_cpc_try": 245,
+        "top_bid_range_try": "95.0 - 310.0",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/kurumsal-seo-hizmeti/"
+      },
+      {
+        "keyword": "meta reklam ajansı",
+        "monthly_volume": 173,
+        "trend_yoy_pct": 23.8,
+        "avg_cpc_try": 185,
+        "top_bid_range_try": "45.0 - 290.0",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/facebook-reklam-verme/"
+      },
+      {
+        "keyword": "linkedin reklam verme",
+        "monthly_volume": 90,
+        "trend_yoy_pct": 31.2,
+        "avg_cpc_try": 274.8,
+        "top_bid_range_try": "26.4 - 370.7",
+        "intent": "transactional",
+        "target_url": "https://212medya.com.tr/linkedin-reklam-verme/"
+      },
+      {
+        "keyword": "google ads hesap analizi",
+        "monthly_volume": 90,
+        "trend_yoy_pct": 33.3,
+        "avg_cpc_try": 396.4,
+        "top_bid_range_try": "45.9 - 233.4",
+        "intent": "commercial",
+        "target_url": "https://212medya.com.tr/google-ads-hesap-analizi/"
+      }
+    ]
+  },
+  "agency_management_fee_212medya": {
+    "note": "KDV hariç, reklam bütçesinden ayrı; kurulum bedeli ve taahhüt yok.",
+    "tiers": [
+      {
+        "monthly_ad_budget_try": "0 – 50.000",
+        "fee": "12.000 TRY sabit"
+      },
+      {
+        "monthly_ad_budget_try": "50.000 – 250.000",
+        "fee": "bütçenin %15i (en az 12.000 TRY)"
+      },
+      {
+        "monthly_ad_budget_try": "250.000 üzeri",
+        "fee": "bütçenin %10u (en az 37.500 TRY)"
+      }
+    ]
+  }
 }
